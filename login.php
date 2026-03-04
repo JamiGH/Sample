@@ -58,7 +58,7 @@ if (!empty($_POST['user'])) {
     <div class="card shadow-lg p-4 rounded-4" style="width: 100%; max-width: 400px;">
         <h4 class="text-center mb-4"><i class="bi bi-person-circle me-2"></i>Login</h4>
         <form action="login.php" method="post">
-            <label class="form-label">Enter your Username</label>
+            <label class="form-label">Enter your User Pangalan</label>
             <input name="user" class="form-control mb-3" required>
             <input type="submit" value="login now" name="submit" class="btn btn-primary w-100 mb-2">
         </form>
